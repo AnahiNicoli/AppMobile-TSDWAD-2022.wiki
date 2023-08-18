@@ -1,0 +1,1 @@
+lista de historias de usuario detalladas que describen las funcionalidades y características clave de la aplicación
