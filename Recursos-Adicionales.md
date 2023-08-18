@@ -1,0 +1,1 @@
+recursos adicionales que pueden ser útiles para el equipo de desarrollo, como enlaces a tutoriales, cursos en línea, herramientas recomendadas y fuentes de información.
