@@ -1,0 +1,1 @@
+guía detallada sobre cómo utilizar el tablero Scrum
