@@ -1,0 +1,1 @@
+documentación técnica detallada sobre el código, las API y cualquier otro aspecto relevante del desarrollo.
