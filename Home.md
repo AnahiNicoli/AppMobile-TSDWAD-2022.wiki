@@ -1,6 +1,6 @@
 # Introducción
 
-¡Bienvenido al proyecto BudgetWise! En esta sección, te daremos una visión general de lo que es BudgetWise, su propósito y cómo puedes unirte a nosotros.
+Bienvenido a "BudgetWise," un proyecto dedicado a desarrollar una aplicación de software diseñada para hacer que la creación y gestión de presupuestos sea más eficiente y efectiva. Estamos emocionados de compartir nuestra visión y valores fundamentales contigo, así como ofrecerte la oportunidad de unirte a nuestro equipo.
 
 ## Nuestra Misión
 
@@ -12,16 +12,16 @@ Imagina un mundo donde crear presupuestos ya no sea una tarea abrumadora y tedio
 
 ## Valores Fundamentales
 
-En BudgetWise, nos guiamos por valores fundamentales que definen quiénes somos y cómo trabajamos en equipo:
 
-- **Innovación**: Buscamos constantemente formas creativas de mejorar y optimizar nuestros procesos y productos.
-- **Colaboración**: Creemos en la fuerza de la colaboración y valoramos las diversas perspectivas que cada miembro del equipo aporta.
-- **Excelencia**: Nos esforzamos por la excelencia en cada línea de código que escribimos y en cada característica que desarrollamos.
-- **Empoderamiento**: Capacitamos a nuestros usuarios al proporcionarles herramientas poderosas que les permitan lograr sus objetivos financieros.
-- **Adaptabilidad**: Abrazamos el cambio y nos adaptamos rápidamente a las nuevas circunstancias y desafíos.
+Nuestros valores fundamentales son la base de todo lo que hacemos en "BudgetWise". Estos valores guían nuestras acciones y decisiones en cada etapa del desarrollo de la aplicación:
+
+- **Innovación**: Buscamos constantemente nuevas formas de mejorar y simplificar la presupuestación. Estamos comprometidos con la innovación y la adopción de las últimas tecnologías para ofrecer la mejor experiencia a nuestros usuarios.
+- **Calidad**: Nos esforzamos por ofrecer la más alta calidad en todo lo que hacemos. Desde el diseño de la interfaz de usuario hasta el rendimiento de la aplicación, la calidad es nuestra prioridad.
+- **Facilidad de Uso**: Entendemos la importancia de una experiencia de usuario intuitiva y sin complicaciones. Nuestra aplicación se diseñará pensando en la facilidad de uso, para que cualquier persona pueda crear presupuestos sin problemas.
+- **Transparencia**: Valoramos la transparencia en todas nuestras interacciones. Queremos que nuestros usuarios confíen en nosotros y sepan que pueden contar con nosotros para proporcionar información precisa y honesta.
 
 ## Únete a Nosotros
 
-BudgetWise es un proyecto emocionante y dinámico, y estamos encantados de tenerte a bordo. Ya seas un desarrollador experimentado, un apasionado del diseño de UX/UI o simplemente alguien entusiasmado por contribuir, ¡hay un lugar para ti en nuestro equipo! Explora las diferentes secciones de esta Wiki para obtener más información sobre cómo puedes involucrarte y hacer una diferencia en el éxito de BudgetWise.
+Si compartes nuestra pasión por la innovación, la calidad y la mejora de la presupuestación, te invitamos a unirte a nuestro equipo en "BudgetWise". Estamos comprometidos a construir una comunidad de profesionales dedicados que trabajen juntos para lograr nuestra visión.
 
-No dudes en investigar mas nuestra Wiki. Juntos, estamos construyendo algo asombroso y esperamos compartir este viaje emocionante contigo.
+Explora las oportunidades de colaboración con nosotros y sé parte de un proyecto emocionante que tiene como objetivo hacer que la presupuestación sea más inteligente y eficiente. ¡Esperamos trabajar contigo para hacer realidad nuestra visión!
