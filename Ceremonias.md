@@ -1,4 +1,4 @@
-## Spint 0 
+## Sprint 0 
 
 Resumen de la [Planning Meeting](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit?usp=drive_link)
 
