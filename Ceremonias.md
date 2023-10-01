@@ -63,3 +63,75 @@ El equipo trabajó en definir requerimientos funcionales para la aplicación, re
 - [Documentación Sprint 0](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit)
 - [Script de la Base de Datos](https://docs.google.com/document/d/1OvdF2sztHJRnUUbTE2ApIYvPDKOeD6jO/edit?rtpof=true#heading=h.gjdgxs)
 
+
+## Sprint 1
+
+**Resumen de la [Planning Meeting](https://docs.google.com/document/d/1R8EUOF7iNGaaJPRCMH2RPXDlQd1YkIMa/edit?usp=drive_link&ouid=116163540051821213570&rtpof=true&sd=true) - Sprint 0 (Análisis y Diseño)** 
+
+- **Fecha:** 07/09/2023
+- **Duración: 2hs** 
+- **Asistentes:**
+  - Anahí Nícoli - Scrum Master
+  - Pablo Jeremías Novillo
+  - Martín Sánchez
+  - Augusto Dizanzo
+  - Alejandro Leyton
+  - William Leyton
+  - Luis Fernando Ramos
+
+**Objetivo de la Reunión:**
+Definir las tareas, el alcance y el cronograma para el sprint de análisis y diseño (Sprint 1) del proyecto "BudgetWise".
+
+**Historias de Usuario (H de U):**
+14 HU creadas en Total
+
+**Definición de Tareas:**
+- Crear DER y modelo relacional para documentar las tablas de la DB.
+- Crear Diagrama de clases y casos de uso para facilitar el modelado de la POO.
+- Script sql de la base de datos actualizada con las tablas nuevas.
+- Tenting: Planificar 3 casos de prueba para la app a desarrollar en el proyecto, de acuerdo a lo sugerido en el [enlace al siguiente doc](https://acceso.ispc.edu.ar/pluginfile.php/124891/mod_resource/content/1/Modulo%201%20-%203%20-%20Pr%C3%A1ctica%20primer%20Caso%20de%20Prueba%20Sencillo%20%20-%20%20Testing%20ISP%20-%20Anah%C3%AD%20Hern%C3%A1ndez.docx.pdf). Dejar registro dentro de una nueva pagina de la WIKI, denominada testing (Uds deciden si lo hacen sobre el mismo archivo md o linkean un google docs, sheet).
+- Instalación y descarga (chequear que lo tenga todo el equipo).
+- Actualización del repositorio grupal con creación de rama personal.
+- Diseño de pantallas de Activity.
+- Incorporar la navegabilidad de la aplicación completa.
+-Hacer video breve donde se observe el recorrido.
+-Documentar las capturas de las Activity en un anexo II del IEEE830
+
+
+
+
+**Enlaces Relevantes:**
+- [Maquetación en Figma](https://www.billdu.com/es/facturas/)
+- [DER](https://www.lucidchart.com/pages/es/que-es-un-diagrama-entidad-relacion)
+- [Diagrama de casos de uso](https://creately.com/blog/es/diagramas/tutorial-diagrama-caso-de-uso/)
+
+# Resumen de las Dailys
+**07/09 al 30/09: Sprint 1: Activities, DER, ER, CDU, DC **
+
+**Resumen:**
+El equipo trabajó en la capacitación en el uso de Android Studio, la creación del script de la base de datos junto al DEER y modelo relacional. También se detallaron los casos de uso y el diagrama de clases para facilitar el modelado de la POO.
+En el área testing se planificaron 3 casos de prueba para desarrollar en el proyecto. 
+
+**Dailys Detalladas:**
+- **20/8 PLANNING MEETING:** Asistencia perfecta. Se definieron los objetivos del Sprint 1 y se asignaron tareas iniciales.
+- **21/8:** Instalaciones y asesoramiento del equipo, recopilación de material didáctico.
+- **22/
+
+8:** Testeo de apps en el mercado y inicio del proyecto en Figma.
+- **23/8:** Convocatoria a reunión con asistencia perfecta. Quedó pendiente analizar Historias de Usuario y pasarlas a tareas en GitHub.
+- **26/8:** Actualización de Issues.
+- **27/8:** Inicio del script de la base de datos y selección individual de tareas.
+- **28/8:** Inicio del script de la base de datos y diagramas en Mermaid.
+- **29/8:** Reunión en Discord para avanzar en la base de datos y los diagramas.
+- **30/8:** Clase de consulta y revisión de pautas. Se planteó la necesidad de pasar las Historias de Usuario a tareas en GitHub.
+- **31/8:** Reunión en Discord para editar el repositorio, tipear las dailys, ajustar el Figma y rellenar el IEEE830.
+- **1/9:** Creación del proyecto en Motion, orden en el drive y solicitud de revisión de la base de datos.
+- **2/9:** Trabajo en el prototipo funcional inicial en Figma.
+- **3/9:** Continuación del trabajo en el prototipo funcional y solicitud de testeo funcional.
+- **4/9:** Ajustes en los documentos.
+- **5/9:** Cierre del Sprint 0.
+
+**Enlaces Relevantes:**
+- [Documentación Sprint 1](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit)
+- [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link)
+
