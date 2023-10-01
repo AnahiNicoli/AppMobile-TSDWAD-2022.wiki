@@ -116,21 +116,21 @@ En el área testing se planificaron 3 casos de prueba para desarrollar en el pro
 
 **Dailys:**
 - **11/9 PLANNING MEETING:** 
-Asistencia perfecta. 
-Se definieron los objetivos del Sprint 1.
-Se asignaron tareas iniciales.
+- Asistencia perfecta. 
+- Se definieron los objetivos del Sprint 1.
+- Se asignaron tareas iniciales.
 
 - **11 al 17/9:** 
-Asesoramiento del equipo.
-Recopilación de material didáctico.
-Realizamos un curso de Android Studio vía YouTube. 
-Nos capacitamos con el material que se encuentra en el aula.**
+- Asesoramiento del equipo.
+- Recopilación de material didáctico.
+- Realizamos un curso de Android Studio vía YouTube. 
+- Nos capacitamos con el material que se encuentra en el aula.**
 
 - **18 al 24/9:** 
 
-Inicia el trabajo sobre la navegabilidad.
-Se realizaron diversas reuniones de equipo para coordinar detalles y revisar los ejemplos de casos de prueba (Testing).
-Se trabajó de manera detallada en los diagramas DER, ER, DCU y DC**
+- Inicia el trabajo sobre la navegabilidad.
+- Se realizaron diversas reuniones de equipo para coordinar detalles y revisar los ejemplos de casos de prueba (Testing).
+- Se trabajó de manera detallada en los diagramas DER, ER, DCU y DC**
 
 - **25 al 30/9:** 
 Se concluye con la realización de los diversos diagramas y su incorporación al documento IEEE830.
@@ -143,6 +143,7 @@ Se trabaja sobre el documento IEEE830 Anexo.**
 - [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link)
 
 - [EER](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit)
+
 - [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link))
 
 - [DCU](https://drive.google.com/file/d/1hRN1K6L-3LuwJIrXOzvRQf7aizU8QFG_/view?usp=drive_link)
