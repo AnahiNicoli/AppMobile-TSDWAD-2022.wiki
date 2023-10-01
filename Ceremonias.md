@@ -68,7 +68,7 @@ El equipo trabajó en definir requerimientos funcionales para la aplicación, re
 
 **Resumen de la [Planning Meeting](https://docs.google.com/document/d/1R8EUOF7iNGaaJPRCMH2RPXDlQd1YkIMa/edit?usp=drive_link&ouid=116163540051821213570&rtpof=true&sd=true) - Sprint 0 (Análisis y Diseño)** 
 
-- **Fecha:** 07/09/2023
+- **Fecha:** 11/09/2023
 - **Duración: 2hs** 
 - **Asistentes:**
   - Anahí Nícoli - Scrum Master
@@ -82,8 +82,8 @@ El equipo trabajó en definir requerimientos funcionales para la aplicación, re
 **Objetivo de la Reunión:**
 Definir las tareas, el alcance y el cronograma para el sprint de análisis y diseño (Sprint 1) del proyecto "BudgetWise".
 
-**Historias de Usuario (H de U):**
-14 HU creadas en Total
+**#TK:**
+14 #TK creadas en Total.
 
 **Definición de Tareas:**
 - Crear DER y modelo relacional para documentar las tablas de la DB.
@@ -106,32 +106,45 @@ Definir las tareas, el alcance y el cronograma para el sprint de análisis y dis
 - [Diagrama de casos de uso](https://creately.com/blog/es/diagramas/tutorial-diagrama-caso-de-uso/)
 
 # Resumen de las Dailys
-**07/09 al 30/09: Sprint 1: Activities, DER, ER, CDU, DC **
+**11/09 al 30/09: Sprint 1: Activities, DER, ER, CDU, DC **
 
 **Resumen:**
 El equipo trabajó en la capacitación en el uso de Android Studio, la creación del script de la base de datos junto al DEER y modelo relacional. También se detallaron los casos de uso y el diagrama de clases para facilitar el modelado de la POO.
 En el área testing se planificaron 3 casos de prueba para desarrollar en el proyecto. 
 
-**Dailys Detalladas:**
-- **20/8 PLANNING MEETING:** Asistencia perfecta. Se definieron los objetivos del Sprint 1 y se asignaron tareas iniciales.
-- **21/8:** Instalaciones y asesoramiento del equipo, recopilación de material didáctico.
-- **22/
+**Dailys:**
+- **11/9 PLANNING MEETING:** 
+Asistencia perfecta. 
+Se definieron los objetivos del Sprint 1.
+Se asignaron tareas iniciales.
 
-8:** Testeo de apps en el mercado y inicio del proyecto en Figma.
-- **23/8:** Convocatoria a reunión con asistencia perfecta. Quedó pendiente analizar Historias de Usuario y pasarlas a tareas en GitHub.
-- **26/8:** Actualización de Issues.
-- **27/8:** Inicio del script de la base de datos y selección individual de tareas.
-- **28/8:** Inicio del script de la base de datos y diagramas en Mermaid.
-- **29/8:** Reunión en Discord para avanzar en la base de datos y los diagramas.
-- **30/8:** Clase de consulta y revisión de pautas. Se planteó la necesidad de pasar las Historias de Usuario a tareas en GitHub.
-- **31/8:** Reunión en Discord para editar el repositorio, tipear las dailys, ajustar el Figma y rellenar el IEEE830.
-- **1/9:** Creación del proyecto en Motion, orden en el drive y solicitud de revisión de la base de datos.
-- **2/9:** Trabajo en el prototipo funcional inicial en Figma.
-- **3/9:** Continuación del trabajo en el prototipo funcional y solicitud de testeo funcional.
-- **4/9:** Ajustes en los documentos.
-- **5/9:** Cierre del Sprint 0.
+- **11 al 17/9:** 
+Asesoramiento del equipo.
+Recopilación de material didáctico.
+Realizamos un curso de Android Studio vía YouTube. 
+Nos capacitamos con el material que se encuentra en el aula.**
+
+- **18 al 24/9:** 
+
+Inicia el trabajo sobre la navegabilidad.
+Se realizaron diversas reuniones de equipo para coordinar detalles y revisar los ejemplos de casos de prueba (Testing).
+Se trabajó de manera detallada en los diagramas DER, ER, DCU y DC**
+
+- **25 al 30/9:** 
+Se concluye con la realización de los diversos diagramas y su incorporación al documento IEEE830.
+La navegabilidad de diversas vistas se encuentra lista.
+Se realizan múltiples reuniones de equipo a diario donde participamos de manera alternada según el área en que estamos trabajando. 
+Se trabaja sobre el documento IEEE830 Anexo.**
 
 **Enlaces Relevantes:**
 - [Documentación Sprint 1](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit)
 - [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link)
+
+- [EER](- [Documentación Sprint 1](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit)
+- [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link))
+
+- [DCU](https://drive.google.com/file/d/1hRN1K6L-3LuwJIrXOzvRQf7aizU8QFG_/view?usp=drive_link)
+
+- [DC](https://drive.google.com/file/d/19PamKyUxdsgTpkbI7Io4mdT8FlCn43eo/view?usp=drive_link)
+
 
