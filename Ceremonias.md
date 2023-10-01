@@ -102,6 +102,7 @@ Definir las tareas, el alcance y el cronograma para el sprint de análisis y dis
 
 **Enlaces Relevantes:**
 - [Maquetación en Figma](https://www.figma.com/proto/AVOAR9SqpBYxzSZvDx1aEL/Budget-Wise-Proto?type=design&node-id=592-390&t=lCdvQ3ckuKzTUaxh-1&scaling=min-zoom&page-id=468%3A2248&starting-point-node-id=592%3A390&mode=design)
+- [VIDEO DEMO](https://drive.google.com/file/d/1xvrKjpASZG2Bm3lVYNkRJqXrkKgePC-K/view?usp=sharing)
 - [DER](https://www.lucidchart.com/pages/es/que-es-un-diagrama-entidad-relacion)
 - [Diagrama de casos de uso](https://creately.com/blog/es/diagramas/tutorial-diagrama-caso-de-uso/)
 
