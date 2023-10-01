@@ -144,7 +144,7 @@ Se trabaja sobre el documento IEEE830 Anexo.**
 
 - [EER](https://drive.google.com/file/d/14YCFfV2qYSna7Y6ooBPLK8u7bz93q0lQ/view?usp=drive_link)
 
-- [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link)
+- [DER](https://drive.google.com/file/d/1qWyLg4i92Rgazr3QBdCp7xbM4zcbGbYU/view?usp=drive_link)
 
 - [DCU](https://drive.google.com/file/d/1hRN1K6L-3LuwJIrXOzvRQf7aizU8QFG_/view?usp=drive_link)
 
