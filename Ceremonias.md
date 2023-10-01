@@ -66,7 +66,7 @@ El equipo trabajó en definir requerimientos funcionales para la aplicación, re
 
 ## Sprint 1
 
-**Resumen de la [Planning Meeting](https://docs.google.com/document/d/1R8EUOF7iNGaaJPRCMH2RPXDlQd1YkIMa/edit?usp=drive_link&ouid=116163540051821213570&rtpof=true&sd=true) - Sprint 0 (Análisis y Diseño)** 
+**Resumen de la [Planning Meeting](https://docs.google.com/document/d/1R8EUOF7iNGaaJPRCMH2RPXDlQd1YkIMa/edit?usp=drive_link&ouid=116163540051821213570&rtpof=true&sd=true) - Sprint 1 (Diagramas y Navegabilidad)** 
 
 - **Fecha:** 11/09/2023
 - **Duración: 2hs** 
@@ -106,7 +106,7 @@ Definir las tareas, el alcance y el cronograma para el sprint de análisis y dis
 - [Diagrama de casos de uso](https://creately.com/blog/es/diagramas/tutorial-diagrama-caso-de-uso/)
 
 # Resumen de las Dailys
-**11/09 al 30/09: Sprint 1: Activities, DER, ER, CDU, DC **
+**11/09 al 30/09: Sprint 1: Activities, DER, ER, CDU, DC**
 
 **Resumen:**
 El equipo trabajó en la capacitación en el uso de Android Studio.
