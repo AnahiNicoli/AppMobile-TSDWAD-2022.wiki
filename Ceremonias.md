@@ -66,7 +66,7 @@ El equipo trabajó en definir requerimientos funcionales para la aplicación, re
 
 ## Sprint 1
 
-**Resumen de la [Planning Meeting](https://docs.google.com/document/d/1R8EUOF7iNGaaJPRCMH2RPXDlQd1YkIMa/edit?usp=drive_link&ouid=116163540051821213570&rtpof=true&sd=true) - Sprint 1 (Diagramas y Navegabilidad)** 
+**Resumen de la [Planning Meeting](https://docs.google.com/document/d/1R8EUOF7iNGaaJPRCMH2RPXDlQd1YkIMa/edit?usp=sharing&ouid=116163540051821213570&rtpof=true&sd=true) - Sprint 1 (Diagramas y Navegabilidad)** 
 
 - **Fecha:** 11/09/2023
 - **Duración: 2hs** 
@@ -139,12 +139,12 @@ Se realizan múltiples reuniones de equipo a diario donde participamos de manera
 Se trabaja sobre el documento IEEE830 Anexo.**
 
 **Enlaces Relevantes:**
-- [Documentación Sprint 1](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit)
+- [Documentación Sprint 1](https://docs.google.com/document/d/1R8EUOF7iNGaaJPRCMH2RPXDlQd1YkIMa/edit?usp=sharing&ouid=116163540051821213570&rtpof=true&sd=true)
 - [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link)
 
 - [EER](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit)
 
-- [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link))
+- [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link)
 
 - [DCU](https://drive.google.com/file/d/1hRN1K6L-3LuwJIrXOzvRQf7aizU8QFG_/view?usp=drive_link)
 
