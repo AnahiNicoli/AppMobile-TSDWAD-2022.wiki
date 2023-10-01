@@ -115,18 +115,18 @@ También se detallaron los casos de uso y el diagrama de clases para facilitar e
 En el área testing se planificaron 3 casos de prueba para desarrollar en el proyecto. 
 
 **Dailys:**
-- **11/9 PLANNING MEETING:** 
+**11/9 PLANNING MEETING:** 
 - Asistencia perfecta. 
 - Se definieron los objetivos del Sprint 1.
 - Se asignaron tareas iniciales.
 
-- **11 al 17/9:** 
+**11 al 17/9:** 
 - Asesoramiento del equipo.
 - Recopilación de material didáctico.
 - Realizamos un curso de Android Studio vía YouTube. 
 - Nos capacitamos con el material que se encuentra en el aula.**
 
-- **18 al 24/9:** 
+**18 al 24/9:** 
 
 - Inicia el trabajo sobre la navegabilidad.
 - Se realizaron diversas reuniones de equipo para coordinar detalles y revisar los ejemplos de casos de prueba (Testing).
