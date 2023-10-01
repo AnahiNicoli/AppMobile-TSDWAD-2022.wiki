@@ -132,7 +132,7 @@ En el área testing se planificaron 3 casos de prueba para desarrollar en el pro
 - Se realizaron diversas reuniones de equipo para coordinar detalles y revisar los ejemplos de casos de prueba (Testing).
 - Se trabajó de manera detallada en los diagramas DER, ER, DCU y DC**
 
-- **25 al 30/9:** 
+**25 al 30/9:** 
 Se concluye con la realización de los diversos diagramas y su incorporación al documento IEEE830.
 La navegabilidad de diversas vistas se encuentra lista.
 Se realizan múltiples reuniones de equipo a diario donde participamos de manera alternada según el área en que estamos trabajando. 
