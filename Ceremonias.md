@@ -101,7 +101,7 @@ Definir las tareas, el alcance y el cronograma para el sprint de análisis y dis
 
 
 **Enlaces Relevantes:**
-- [Maquetación en Figma](https://www.billdu.com/es/facturas/)
+- [Maquetación en Figma](https://www.figma.com/proto/AVOAR9SqpBYxzSZvDx1aEL/Budget-Wise-Proto?type=design&node-id=592-390&t=lCdvQ3ckuKzTUaxh-1&scaling=min-zoom&page-id=468%3A2248&starting-point-node-id=592%3A390&mode=design)
 - [DER](https://www.lucidchart.com/pages/es/que-es-un-diagrama-entidad-relacion)
 - [Diagrama de casos de uso](https://creately.com/blog/es/diagramas/tutorial-diagrama-caso-de-uso/)
 
@@ -109,7 +109,9 @@ Definir las tareas, el alcance y el cronograma para el sprint de análisis y dis
 **11/09 al 30/09: Sprint 1: Activities, DER, ER, CDU, DC **
 
 **Resumen:**
-El equipo trabajó en la capacitación en el uso de Android Studio, la creación del script de la base de datos junto al DEER y modelo relacional. También se detallaron los casos de uso y el diagrama de clases para facilitar el modelado de la POO.
+El equipo trabajó en la capacitación en el uso de Android Studio.
+Se realizaron ajustes en el script de la base de datos junto al DEER y modelo relacional. 
+También se detallaron los casos de uso y el diagrama de clases para facilitar el modelado de la POO.
 En el área testing se planificaron 3 casos de prueba para desarrollar en el proyecto. 
 
 **Dailys:**
@@ -140,7 +142,7 @@ Se trabaja sobre el documento IEEE830 Anexo.**
 - [Documentación Sprint 1](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit)
 - [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link)
 
-- [EER](- [Documentación Sprint 1](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit)
+- [EER](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit)
 - [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link))
 
 - [DCU](https://drive.google.com/file/d/1hRN1K6L-3LuwJIrXOzvRQf7aizU8QFG_/view?usp=drive_link)
