@@ -142,7 +142,7 @@ Se trabaja sobre el documento IEEE830 Anexo.**
 - [Documentación Sprint 1](https://docs.google.com/document/d/1R8EUOF7iNGaaJPRCMH2RPXDlQd1YkIMa/edit?usp=sharing&ouid=116163540051821213570&rtpof=true&sd=true)
 - [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link)
 
-- [EER](https://docs.google.com/document/d/1FRhzut3aBoLavGvTychM9XGS6wXtK7Tokvbj0P0t1fE/edit)
+- [EER](https://drive.google.com/file/d/14YCFfV2qYSna7Y6ooBPLK8u7bz93q0lQ/view?usp=drive_link)
 
 - [Script de la Base de Datos](https://drive.google.com/file/d/1b2T2Y06V3wlCubihLbLW9758utO0w7tp/view?usp=drive_link)
 
