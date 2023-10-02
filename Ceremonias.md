@@ -154,3 +154,34 @@ Se trabaja sobre el documento IEEE830 Anexo.**
 - [VIDEO DEMO](https://drive.google.com/file/d/1xvrKjpASZG2Bm3lVYNkRJqXrkKgePC-K/view?usp=sharing)
 
 
+
+**Review**
+
+Fecha: 1 de octubre de 2023
+Duración: 3 horas
+Lugar: Discord.
+
+Resumen de los puntos clave:
+- Se lograron los objetivos principales del sprint, con un equipo comunicativo, resolutivo y siempre en la búsqueda de soluciones, nos encontramos con algunos ajustes propios de los desafíos que aparecieron en el camino quedando para el futuro algunos cambios pertinentes. El video demo da cuenta del progreso del desarrollo de la app.
+
+ 
+**Retrospectiva**
+
+Fecha: 1 de octubre de 2023
+Duración: 1 hora
+Lugar: Discord. 
+
+
+"Cosas que salieron bien"
+- Se logró el 90% de los objetivos propuestos.
+- El equipo trabajó con celeridad y acertividad.
+- La comunicación fue excelente. 
+- El intercambio de saberes fue fundamental. 
+- Las reuniones de equipo fueron satisfactorias. 
+
+"Áreas de mejora".
+- Cambiar el nombre de la app. 
+- Lograr unidad en diseño.
+- Lograr una experiencia de usuario adecuada. 
+- La gestión del tiempo.
+- La capacitación en manejo de GitHub con Android Studio. 
