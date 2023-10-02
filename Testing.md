@@ -1,0 +1,1 @@
+Planificacion y Ejecucion de Casos de Prueba https://github.com/AnahiNicoli/AppMobile-TSDWAD-2022/blob/main/docs/qa-docs/Planificacion%20y%20Ejecucion%20de%20casos%20de%20pruebas.docx
