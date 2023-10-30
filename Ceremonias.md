@@ -185,3 +185,96 @@ Lugar: Discord.
 - Lograr una experiencia de usuario adecuada. 
 - La gestión del tiempo.
 - La capacitación en manejo de GitHub con Android Studio. 
+
+-----------------------------------------------------------------------
+
+## Sprint 2
+
+**Resumen de la [Planning Meeting]
+- Sprint 2 (Navegabilidad completa, CRUD funcional, Demo final, testing)** 
+
+
+- **Fecha:** 23/10/2023
+- **Duración: 2hs** 
+- **Asistentes:**
+  - Anahí Nícoli - Scrum Master
+  - Pablo Jeremías Novillo
+  - Martín Sánchez
+  - Augusto Dizanzo
+  - Alejandro Leyton
+  - William Leyton
+
+**Objetivo de la Reunión:**
+Definir las tareas, el alcance y el cronograma para el sprint de análisis y diseño (Sprint 2) del proyecto "Budget Companion".
+[Resumen de la planning meeting](https://docs.google.com/document/d/1zwxHl2bM9YVMmDfv3-YJzU-Ign9_cfRv/edit?usp=sharing&ouid=116163540051821213570&rtpof=true&sd=true)
+
+
+**Definición de Tareas:**
+- Funcionalidad completa de la app.
+- CRUD.
+- Testing.
+- Demo.
+- Actualización del repositorio grupal con creación de rama personal.
+-Documentación IEEE830 en formato APA
+
+
+# Resumen de las Dailys
+**23/10: Sprint 2: **
+
+**Dailys:**
+**23/10 PLANNING MEETING:** 
+- Asistencia perfecta. 
+- Se definieron los objetivos del Sprint 2.
+- Se asignaron tareas iniciales.
+
+**24 y 25 de Octubre:** 
+- Asesoramiento del equipo.
+- Recopilación de material didáctico.
+- Testeos en repositorio de prueba a raiz de errores que fueron apareciendo.
+- Realizamos capacita
+- Nos capacitamos con el material que se encuentra en el aula.**
+
+**26 y 27 de Octubre:** 
+
+- Inicia el trabajo sobre la navegabilidad, problemas emergentes.
+- Se realizaron diversas reuniones de equipo para coordinar detalles y revisar los archivos.
+- Se trabajó con mucho conflictos en el repositorio y con el Android Studio**
+
+**28 y 29 de Octubre:** 
+La navegabilidad de diversas vistas se encuentra lista.
+Se realizan múltiples reuniones de equipo a diario donde participamos de manera alternada según el área en que estamos trabajando. 
+Se trabaja sobre el documento IEEE830.**
+
+**Enlaces Relevantes:**
+
+- [VIDEO DEMO](https://drive.google.com/drive/folders/1k4NOOdnTKorVJnwgeg2nuNa2tJabEthj?usp=drive_link)
+
+**Review**
+
+Fecha: 1 de octubre de 2023
+Duración: 3 horas
+Lugar: Discord.
+
+Resumen de los puntos clave:
+- Se lograron en parte los objetivos principales del sprint, con un equipo comunicativo, resolutivo y siempre en la búsqueda de soluciones, nos encontramos con un montón de problemas propios de los desafíos que aparecieron en el camino quedando para el futuro algunos cambios pertinentes. El video demo da cuenta del progreso del desarrollo de la app.
+
+ 
+**Retrospectiva**
+
+Fecha: 29 de octubre de 2023
+Duración: 1 hora
+Lugar: Discord. 
+
+
+"Cosas que salieron bien"
+- Se logró el 60% de los objetivos propuestos.
+- El equipo trabajó con inconvenientes con el repositorio.
+- La comunicación fue excelente. 
+- El intercambio de saberes fue fundamental. 
+- Las reuniones de equipo fueron satisfactorias. 
+
+"Áreas de mejora".
+- Lograr unidad en diseño.
+- Lograr una experiencia de usuario adecuada. 
+- La gestión del tiempo.
+- La capacitación en manejo de GitHub con Android Studio. 
